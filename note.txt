@@ -1,0 +1,21 @@
+Nama Data: E-Lapor Diskominfo DIY
+Source/Link: https://lapor.jogjaprov.go.id/rekapitulasi/rekap-sederhana-aduan
+https://lapor.jogjaprov.go.id/rekapitulasi/rekap-detail-aduan
+Project : Diskominfo DIY
+
+Akses
+db: aduhmas_general
+host: 10.12.0.110
+port: 5432
+schema: lapor_diy
+table:
+1. lapor_main_data
+2. lapor_response 
+3. lapor_disposition
+
+Mapping: 
+https://docs.google.com/spreadsheets/d/1kzOqpp5G3XhKTX9_QMdnPq72gIhRObGLRHWgz1jk1QI/edit?hl=id&gid=1019265363#gid=1019265363
+
+Note:  
+1. lapor_main_data dan lapor_response diambil dari type "Rekap Detail Aduan", lapor_disposition diambil dari type "Rekap Aduan Sederhana".
+2. Untuk deadline di besok
